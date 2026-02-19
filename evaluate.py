@@ -20,7 +20,9 @@ import shutil
 #from av_hubert.avhubert import utils as avhubert_utils
 import soundfile as sf
 import json
+import torch
 import torch.nn.functional as F
+from python_speech_features import logfbank
 from sklearn import metrics
 import argparse
 
